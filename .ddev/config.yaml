@@ -1,0 +1,4 @@
+name: drupal11-base
+type: drupal11
+docroot: web
+php_version: "8.2"
